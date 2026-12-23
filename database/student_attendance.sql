@@ -65,11 +65,11 @@ CREATE TABLE `students` (
 --
 
 INSERT INTO `students` (`id`, `matric_no`, `name`, `course`, `semester`, `created_at`) VALUES
-(1, '25A13G001', 'Ahmad Danish', 'Diploma in IT', 3, '2026-12-23 06:43:52'),
-(2, '25A13G002', 'Muhammad Amir', 'Diploma in IT', 3, '2026-12-23 06:43:52'),
-(3, '25A13G003', 'Nur Aisyah', 'Diploma in IT', 3, '2026-12-23 06:43:52'),
-(4, '25A13G004', 'Daniel Ameer', 'Diploma in IT', 3, '2026-12-23 06:43:52'),
-(5, '25A13G005', 'Siti Nurhaliza', 'Diploma in IT', 3, '2026-12-23 06:43:52');
+(1, 'DEMO001', 'Alex Demo', 'Diploma in IT', 3, '2026-12-23 06:43:52'),
+(2, 'DEMO002', 'Jamie Demo', 'Diploma in IT', 3, '2026-12-23 06:43:52'),
+(3, 'DEMO003', 'Taylor Demo', 'Diploma in IT', 3, '2026-12-23 06:43:52'),
+(4, 'DEMO004', 'Jordan Demo', 'Diploma in IT', 3, '2026-12-23 06:43:52'),
+(5, 'DEMO005', 'Casey Demo', 'Diploma in IT', 3, '2026-12-23 06:43:52');
 
 --
 -- Indexes for dumped tables
